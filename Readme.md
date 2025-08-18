@@ -79,15 +79,19 @@ See the [`Dashboard Images`](./Dashboard%20Images/) directory for examples:
 
 ---
 
-## License
+## Contact
 
-This project is licensed under the MIT License.
+Contributions and suggestions are welcome!  
+Questions ? Connect with [Sneha Purohit](https://github.com/sneha-purohit).
+Feel free to [open an issue](https://github.com/sneha-purohit/Sales-Analysis-Project/issues) or submit a pull request.
 
 ---
 
-## Contact
+## License
 
- Questions or suggestions? [Sneha Purohit](https://github.com/sneha-purohit).
+This project is licensed under the [MIT License](LICENSE).
+
+
 
 
 
