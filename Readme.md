@@ -31,7 +31,7 @@ This project implements an **E-Commerce Analytics ETL Pipeline** using Python an
 E-Commerce-Analytics-Project/
 │
 ├── E-Commerce Analytics.ipynb       # Jupyter notebook for entire ETL process (Python + MySQL)
-├── ECommerce Analytics.sql          # SQL file for table creation and stored procedures
+├── ECommerce_Analytics.sql          # SQL file for table creation and stored procedures
 ├── Dashboard Images/                # Power BI dashboard screenshots
 ├── data.csv                         # Example dataset (not included in repo)
 ├── README.md
@@ -45,7 +45,7 @@ E-Commerce-Analytics-Project/
 ### 1. MySQL Database
 
 - Create a MySQL database (e.g., `ECommerceAnalytics`).
-- Use the provided `ECommerce Analytics.sql` file to create the required table(s) and stored procedure(s), such as `RawSalesData` and `sp_CleanAndTransferData`.
+- Use the provided `ECommerce_Analytics.sql` file to create the required table(s) and stored procedure(s), such as `RawSalesData` and `sp_CleanAndTransferData`.
 - Update your MySQL credentials in the notebook code.
 
 ### 2. ETL Pipeline (Python in Jupyter Notebook)
