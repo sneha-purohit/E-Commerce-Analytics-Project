@@ -87,7 +87,7 @@ This project is licensed under the MIT License.
 
 ## Contact
 
-Created by [Sneha Purohit](https://github.com/sneha-purohit).
+ Questions or suggestions? [Sneha Purohit](https://github.com/sneha-purohit).
 
-Questions or suggestions?  
-Open an issue 
+
+
